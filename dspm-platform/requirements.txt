@@ -1,0 +1,12 @@
+presidio-analyzer
+spacy
+redis
+psycopg[binary]
+pytesseract
+pdf2image
+pillow
+pypdf
+python-docx
+openpyxl
+langgraph
+mcp
